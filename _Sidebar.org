@@ -1,7 +1,7 @@
 * *Wiki*
 ** English
-*** [[www.google.com.br][Introduction]]
+*** [[www.google.com.br][Presentation]]
 *** [[www.google.com.br][Installation]]
 ** Português
-*** [[www.google.com.br][Introdução]]
+*** [[www.google.com.br][Apresentação]]
 *** [[www.google.com.br][Instalação]]

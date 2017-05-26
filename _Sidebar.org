@@ -1,9 +1,7 @@
-* Wiki
+* Wiki * 
 ** English
 *** Introduction
-*** How-To
-**** Installation
+*** Installation
 ** Português
 *** Introdução
-*** Como fazer
-**** Instalação
+*** Instalação

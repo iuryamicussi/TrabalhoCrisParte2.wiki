@@ -1,7 +1,7 @@
 * *Wiki*
 ** English
-*** Introduction
-*** Installation
+*** [Introduction]
+*** [Installation]
 ** Português
-*** Introdução
-*** Instalação
+*** [Introdução]
+*** [Instalação]

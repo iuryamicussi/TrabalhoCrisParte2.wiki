@@ -1,7 +1,5 @@
 * *[[https://github.com/iuryamicussi/TrabalhoCrisParte2/wiki][Home]]*
 ** English
-*** [[www.google.com.br][Presentation]]
 *** [[www.google.com.br][Installation]]
 ** Português
-*** [[www.google.com.br][Apresentação]]
 *** [[www.google.com.br][Instalação]]
